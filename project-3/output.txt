@@ -1,0 +1,22 @@
+Parameterized ALU Output
+
+A = 0101
+B = 0011
+
+Sel = 00
+Operation : Addition
+Output = 1000
+
+Sel = 01
+Operation : Subtraction
+Output = 0010
+
+Sel = 10
+Operation : AND
+Output = 0001
+
+Sel = 11
+Operation : OR
+Output = 0111
+
+Simulation completed successfully.
